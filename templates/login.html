@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المساعد الذكي للطالب</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h1>المساعد الذكي للطالب</h1>
+        <div class="nav-links">
+            <a href="/">الرئيسية</a>
+            <a href="/subjects">المواد</a>
+            <a href="/chat">المساعد</a>
+            <a href="/about">من نحن</a>
+            <a href="/contact">تواصل معنا</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>مرحبًا بك في موقع المساعد الذكي للطالب</h2>
+            <p>
+                منصة تعليمية ذكية تساعد الطلاب في فهم الدروس، حل الأسئلة، وتقديم شرح مبسط
+                باستخدام الذكاء الاصطناعي.
+            </p>
+            <div class="hero-buttons">
+                <a href="/login" class="btn">تسجيل الدخول</a>
+                <a href="/register" class="btn secondary">إنشاء حساب</a>
+                <a href="/chat" class="btn">ابدأ الآن</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <h2>مميزات المشروع</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>شرح ذكي</h3>
+                <p>الحصول على شرح مبسط ومفهوم للأسئلة والدروس.</p>
+            </div>
+            <div class="card">
+                <h3>مساعد تعليمي</h3>
+                <p>الإجابة على أسئلة الطلاب في مختلف المواد الدراسية.</p>
+            </div>
+            <div class="card">
+                <h3>واجهة سهلة</h3>
+                <p>تصميم بسيط وجذاب يسهل على الطالب استخدام الموقع.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="dev-section">
+        <h2>فريق التطوير</h2>
+        <div class="dev-cards">
+            <div class="dev-card">
+                <h3>آية الصباحي</h3>
+                <p>مطورة المشروع والواجهة الذكية</p>
+            </div>
+            <div class="dev-card">
+                <h3>آمنة الدعبوش</h3>
+                <p>تصميم الواجهات وتجربة المستخدم</p>
+            </div>
+            <div class="dev-card">
+                <h3>ريام سلمان</h3>
+                <p>تنسيق الصفحات وتنظيم المحتوى</p>
+            </div>
+            <div class="dev-card">
+                <h3>سارة الشرعبي</h3>
+                <p>المساعدة في تطوير النظام واختباره</p>
+            </div>
+            <div class="dev-card">
+                <h3>سارة عبيد</h3>
+                <p>إعداد البيانات والتوثيق والمتابعة</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <p>تم تطوير هذا المشروع بواسطة:</p>
+        <div class="developers">
+            <span>آية الصباحي</span>
+            <span>آمنة الدعبوش</span>
+            <span>ريام سلمان</span>
+            <span>سارة الشرعبي</span>
+            <span>سارة عبيد</span>
+        </div>
+    </footer>
+
+</body>
+</html>

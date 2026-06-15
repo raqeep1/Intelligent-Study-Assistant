@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنشاء حساب</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h1>المساعد الذكي للطالب</h1>
+        <div class="nav-links">
+            <a href="/">الرئيسية</a>
+            <a href="/chat">المساعد</a>
+        </div>
+    </nav>
+
+    <div class="form-page">
+        <div class="form-box">
+            <h2>إنشاء حساب جديد</h2>
+            <form>
+                <input type="text" placeholder="الاسم الكامل" required>
+                <input type="email" placeholder="البريد الإلكتروني" required>
+                <input type="password" placeholder="كلمة المرور" required>
+                <button type="submit" class="btn">إنشاء الحساب</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <p>تم تطوير هذا المشروع بواسطة:</p>
+        <div class="developers">
+            <span>آية الصباحي</span>
+            <span>آمنة الدعبوش</span>
+            <span>ريام سلمان</span>
+            <span>سارة الشرعبي</span>
+            <span>سارة عبيد</span>
+        </div>
+    </footer>
+
+</body>
+</html>
